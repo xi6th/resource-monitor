@@ -1,0 +1,47 @@
+/* Resource Monitor — dark, quiet, tabular. Shares its palette with Container Monitor.
+   Palette: text #ecebea / #a8a6a3 / #7d7b78, hairline rgba(255,255,255,.07),
+   accent #78aeed, warn #f8e45c, bad #ff7b63, track rgba(255,255,255,.08). */
+
+/* Top bar */
+.rm-panel { spacing: 4px; }
+.rm-panel-item { spacing: 5px; margin-left: 6px; }
+.rm-tag { font-size: 7.5pt; font-weight: bold; color: #a8a6a3; padding-top: 1px; }
+.rm-value { font-feature-settings: "tnum"; min-width: 34px; text-align: right; }
+.rm-value-net { min-width: 112px; }
+.rm-value.rm-bad { color: #ff7b63; }
+
+/* Menu */
+.rm-menu { min-width: 360px; max-width: 360px; }
+.rm-menu .popup-separator-menu-item { margin: 4px 14px; height: 1px; }
+.rm-menu .popup-separator-menu-item .popup-separator-menu-item-separator {
+    background-color: rgba(255,255,255,0.07); height: 1px; margin: 0;
+}
+.rm-block { padding: 10px 16px 8px 16px; margin: 0; }
+.rm-block:hover, .rm-block:focus { background-color: transparent; }
+
+.rm-header { font-size: 8pt; font-weight: bold; letter-spacing: 1.5px; color: #a8a6a3; }
+.rm-big { font-size: 15pt; font-weight: 600; color: #ecebea; font-feature-settings: "tnum"; }
+.rm-sub { font-size: 8.5pt; color: #7d7b78; font-feature-settings: "tnum"; padding-top: 3px; }
+.rm-tight { padding-top: 5px; }
+.rm-subhead { padding-top: 10px; }
+.rm-disk-name { font-size: 9pt; color: #ecebea; padding-top: 3px; }
+
+/* Bars */
+.rm-track { height: 6px; border-radius: 3px; background-color: rgba(255,255,255,0.08); margin-top: 6px; }
+.rm-fill { border-radius: 3px; }
+.rm-fill.rm-ok, .rm-core-fill.rm-ok { background-color: #78aeed; }
+.rm-fill.rm-warn, .rm-core-fill.rm-warn { background-color: #f8e45c; }
+.rm-fill.rm-bad, .rm-core-fill.rm-bad { background-color: #ff7b63; }
+
+/* Per-core bars */
+.rm-cores { spacing: 3px; padding-top: 10px; }
+.rm-core { border-radius: 2px; background-color: rgba(255,255,255,0.08); }
+.rm-core-fill { border-radius: 2px; }
+
+/* Network */
+.rm-rates { padding-top: 4px; }
+.rm-rate { font-size: 11pt; color: #ecebea; font-feature-settings: "tnum"; }
+
+/* Footer */
+.rm-footer { margin: 0 6px 6px 6px; padding: 7px 12px; border-radius: 8px; color: #a8a6a3; font-size: 9.5pt; }
+.rm-footer:hover, .rm-footer:focus { background-color: rgba(255,255,255,0.06); color: #ecebea; }

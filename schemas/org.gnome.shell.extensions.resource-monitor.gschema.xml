@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.resource-monitor" path="/org/gnome/shell/extensions/resource-monitor/">
+    <key name="refresh-interval" type="u">
+      <range min="1" max="10"/>
+      <default>2</default>
+      <summary>Panel refresh interval in seconds (the menu refreshes every second while open)</summary>
+    </key>
+    <key name="panel-cpu" type="b">
+      <default>true</default>
+      <summary>Show CPU usage in the top bar</summary>
+    </key>
+    <key name="panel-memory" type="b">
+      <default>true</default>
+      <summary>Show memory usage in the top bar</summary>
+    </key>
+    <key name="panel-network" type="b">
+      <default>false</default>
+      <summary>Show network throughput in the top bar</summary>
+    </key>
+    <key name="panel-temperature" type="b">
+      <default>false</default>
+      <summary>Show CPU temperature in the top bar</summary>
+    </key>
+    <key name="show-per-core" type="b">
+      <default>true</default>
+      <summary>Show per-core CPU bars in the menu</summary>
+    </key>
+    <key name="show-network" type="b">
+      <default>true</default>
+      <summary>Show the network section in the menu</summary>
+    </key>
+    <key name="show-disks" type="b">
+      <default>true</default>
+      <summary>Show the disks section in the menu</summary>
+    </key>
+  </schema>
+</schemalist>

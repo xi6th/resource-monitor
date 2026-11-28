@@ -1,0 +1,9 @@
+{
+  "uuid": "resource-monitor@xi6th",
+  "name": "Resource Monitor",
+  "description": "Monitor CPU, memory, network, disks and temperatures from the top bar. Reads /proc and /sys directly, with per-core usage, load, uptime and a live breakdown in the menu.",
+  "shell-version": ["48"],
+  "settings-schema": "org.gnome.shell.extensions.resource-monitor",
+  "url": "https://github.com/xi6th/resource-monitor",
+  "version": 1
+}

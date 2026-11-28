@@ -1,0 +1,32 @@
+# AI assistant / agent files
+.claude/
+CLAUDE.md
+.claude.json
+.mcp.json
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.aider*
+.continue/
+.codeium/
+.github/copilot-instructions.md
+.copilot/
+.gemini/
+GEMINI.md
+AGENTS.md
+.agents/
+.codex/
+.clinerules
+.roo/
+.kilocode/
+
+# Build artifacts
+*.zip
+schemas/gschemas.compiled
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
